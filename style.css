@@ -893,3 +893,212 @@ body.light .mod-version {
         linear-gradient(90deg, rgba(0,0,0,0.1) 1px, transparent 1px);
     background-size: 20px 20px;
 }
+/* ================================
+   MOBILE RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+        gap: 10px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-extras {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .search-bar {
+        width: 80%;
+    }
+
+    .search-bar:focus {
+        width: 80%;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* Mods Section */
+    .mods-section {
+        padding: 40px 20px;
+    }
+
+    .mods-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-buttons {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+
+    /* About Page */
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+
+    .stat-box h2 {
+        font-size: 1.8rem;
+    }
+
+    .about-story {
+        padding: 25px;
+    }
+
+    /* Contact Page */
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery Page */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-tabs {
+        gap: 10px;
+    }
+
+    .gallery-tab {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    /* Discord Section */
+    .discord-box {
+        padding: 30px 20px;
+    }
+
+    .discord-box h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    /* About Hero */
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+
+    /* Mod Card */
+    .mod-stats {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* About Stats */
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+
+    /* Hero */
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    /* Navbar Logo */
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    /* Discord */
+    .discord-box h2 {
+        font-size: 1.3rem;
+    }
+
+    .btn-discord {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+
+    /* Mods section */
+    .mods-section h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Gallery */
+    .gallery-section {
+        padding: 40px 20px;
+    }
+
+}
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    background: transparent;
+    border: 2px solid #00d4aa;
+    color: #00d4aa;
+    font-size: 1.3rem;
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+        order: 3;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 1.1rem;
+        padding: 8px 0;
+        border-bottom: 1px solid #2a2a4a;
+    }
+}

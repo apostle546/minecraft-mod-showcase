@@ -22,13 +22,15 @@
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="logo">⚒️ ModShowcase</div>
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
         <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#mods">Mods</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="#discord">Discord</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul><li><a href="gallery.html">Gallery</a></li>
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#mods" onclick="closeMenu()">Mods</a></li>
+            <li><a href="about.html" onclick="closeMenu()">About</a></li>
+            <li><a href="gallery.html" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="#discord" onclick="closeMenu()">Discord</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
         <div class="nav-extras">
             <input type="text" id="searchInput" placeholder="🔍 Search mods..." onkeyup="searchMods()" class="search-bar">
             <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
@@ -190,6 +192,7 @@
                     <li><a href="#home">Home</a></li>
                     <li><a href="#mods">Mods</a></li>
                     <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="#discord">Discord</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
@@ -220,5 +223,4 @@
 
     <script src="script.js"></script>
 </body>
-<
-
+</html>

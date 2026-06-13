@@ -109,3 +109,13 @@ function submitForm() {
     document.getElementById('contactEmail').value = '';
     document.getElementById('contactMessage').value = '';
 }
+// Hamburger Menu
+function toggleMenu() {
+    const nav = document.querySelector('.nav-links');
+    nav.classList.toggle('open');
+}
+// Close mobile menu when link clicked
+function closeMenu() {
+    const nav = document.querySelector('.nav-links');
+    nav.classList.remove('open');
+}
