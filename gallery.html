@@ -8,16 +8,16 @@
 </head>
 <body>
 
-    <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="logo">⚒️ ModShowcase</div>
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#mods">Mods</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="index.html#discord">Discord</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+            <li><a href="index.html#mods" onclick="closeMenu()">Mods</a></li>
+            <li><a href="about.html" onclick="closeMenu()">About</a></li>
+            <li><a href="gallery.html" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="index.html#discord" onclick="closeMenu()">Discord</a></li>
+            <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
         </ul>
         <div class="nav-extras">
             <input type="text" placeholder="🔍 Search mods..." class="search-bar">
@@ -25,22 +25,18 @@
         </div>
     </nav>
 
-    <!-- Gallery Hero -->
     <section class="about-hero">
         <h1>🎬 Gallery</h1>
         <p>Screenshots and gameplay videos from my Minecraft mods</p>
     </section>
 
-    <!-- Gallery Section -->
     <section class="gallery-section">
 
-        <!-- Tabs -->
         <div class="gallery-tabs">
             <button class="gallery-tab active" onclick="switchTab('videos', this)">🎬 Videos</button>
             <button class="gallery-tab" onclick="switchTab('images', this)">🖼️ Images</button>
         </div>
 
-        <!-- Videos Tab -->
         <div id="tab-videos" class="tab-content active">
             <div class="gallery-grid">
 
@@ -102,7 +98,6 @@
             </div>
         </div>
 
-        <!-- Images Tab -->
         <div id="tab-images" class="tab-content">
             <div class="gallery-grid">
 
@@ -195,7 +190,6 @@
 
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="footer-grid">
             <div class="footer-col">
@@ -224,7 +218,7 @@
             <div class="footer-col">
                 <h3>Community</h3>
                 <ul>
-                    <li><a href="#">Discord Server</a></li>
+                    <li><a href="https://discord.gg/Jxb6QCQPY" target="_blank">Discord Server</a></li>
                     <li><a href="#">GitHub</a></li>
                     <li><a href="#">CurseForge</a></li>
                     <li><a href="#">Modrinth</a></li>

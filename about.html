@@ -8,14 +8,16 @@
 </head>
 <body>
 
-    <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="logo">⚒️ ModShowcase</div>
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#mods">Mods</a></li>
-            <li><a href="index.html#discord">Discord</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+            <li><a href="index.html#mods" onclick="closeMenu()">Mods</a></li>
+            <li><a href="about.html" onclick="closeMenu()">About</a></li>
+            <li><a href="gallery.html" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="index.html#discord" onclick="closeMenu()">Discord</a></li>
+            <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
         </ul>
         <div class="nav-extras">
             <input type="text" placeholder="🔍 Search mods..." class="search-bar">
@@ -23,38 +25,31 @@
         </div>
     </nav>
 
-    <!-- About Hero -->
     <section class="about-hero">
         <h1>👋 About Me</h1>
         <p>The person behind the mods</p>
     </section>
 
-    <!-- About Content -->
     <section class="about-section">
 
         <div class="about-grid">
-
             <div class="about-card">
                 <div class="about-icon">🎮</div>
                 <h3>Who I Am</h3>
                 <p>I am a passionate Minecraft mod developer who loves creating unique experiences for players. I have been playing Minecraft since early versions and started modding to bring my ideas to life.</p>
             </div>
-
             <div class="about-card">
                 <div class="about-icon">⚙️</div>
                 <h3>What I Build</h3>
                 <p>I specialise in NeoForge, Fabric and Forge mods. From custom items and weapons to world generators and mapping tools — I build mods that enhance your Minecraft experience.</p>
             </div>
-
             <div class="about-card">
                 <div class="about-icon">🌍</div>
                 <h3>My Mission</h3>
                 <p>My goal is to create high quality, well maintained mods that are free for everyone. I listen to community feedback and regularly update my mods with new features and bug fixes.</p>
             </div>
-
         </div>
 
-        <!-- Stats Row -->
         <div class="about-stats">
             <div class="stat-box">
                 <h2>6+</h2>
@@ -74,7 +69,6 @@
             </div>
         </div>
 
-        <!-- My Story -->
         <div class="about-story">
             <h2>📖 My Story</h2>
             <p>It all started when I wanted a mod that didn't exist. Instead of waiting, I decided to learn Java and create it myself. What began as a single mod quickly grew into a full collection as the community embraced my work.</p>
@@ -84,7 +78,6 @@
 
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="footer-grid">
             <div class="footer-col">
@@ -96,7 +89,8 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#mods">Mods</a></li>
-                    <li><a href="index.html#discord">Discord</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
@@ -112,7 +106,7 @@
             <div class="footer-col">
                 <h3>Community</h3>
                 <ul>
-                    <li><a href="#">Discord Server</a></li>
+                    <li><a href="https://discord.gg/Jxb6QCQPY" target="_blank">Discord Server</a></li>
                     <li><a href="#">GitHub</a></li>
                     <li><a href="#">CurseForge</a></li>
                     <li><a href="#">Modrinth</a></li>
