@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Minecraft Mods</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p>Loading ModShowcase...</p>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" onclick="scrollToTop()">⬆</button>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">⚒️ ModShowcase</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#mods">Mods</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#discord">Discord</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul><li><a href="gallery.html">Gallery</a></li>
+        <div class="nav-extras">
+            <input type="text" id="searchInput" placeholder="🔍 Search mods..." onkeyup="searchMods()" class="search-bar">
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Welcome to My Minecraft Mod Showcase</h1>
+        <p>Discover NeoForge, Fabric & Forge mods, custom items, mappings and more!</p>
+        <a href="#mods" class="btn">Explore Mods</a>
+    </section>
+
+    <!-- Mod Cards Section -->
+    <section class="mods-section" id="mods">
+        <h2>Featured Mods</h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterMods('all')">All</button>
+            <button class="filter-btn" onclick="filterMods('neoforge')">NeoForge</button>
+            <button class="filter-btn" onclick="filterMods('fabric')">Fabric</button>
+            <button class="filter-btn" onclick="filterMods('forge')">Forge</button>
+        </div>
+
+        <div class="mods-grid">
+
+            <div class="mod-card">
+                <div class="mod-card-header">
+                    <div class="mod-tag neoforge">NeoForge</div>
+                    <div class="mod-version">v1.2.0</div>
+                </div>
+                <h3>⚙️ Custom Items Mod</h3>
+                <div class="mod-meta">
+                    <span>🎮 MC 1.21.4</span>
+                    <span>⭐ 4.8</span>
+                </div>
+                <p>Adds unique custom items and tools to your Minecraft world.</p>
+                <div class="mod-stats">
+                    <span>⬇️ 10,432 downloads</span>
+                    <span>📅 June 2026</span>
+                </div>
+                <a href="#" class="btn-card">Download</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-card-header">
+                    <div class="mod-tag fabric">Fabric</div>
+                    <div class="mod-version">v2.0.1</div>
+                </div>
+                <h3>🗺️ Mapping Mod</h3>
+                <div class="mod-meta">
+                    <span>🎮 MC 1.21.4</span>
+                    <span>⭐ 4.6</span>
+                </div>
+                <p>Advanced mapping tools for exploring and navigating worlds.</p>
+                <div class="mod-stats">
+                    <span>⬇️ 8,210 downloads</span>
+                    <span>📅 May 2026</span>
+                </div>
+                <a href="#" class="btn-card">Download</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-card-header">
+                    <div class="mod-tag forge">Forge</div>
+                    <div class="mod-version">v1.0.5</div>
+                </div>
+                <h3>🔨 Forge Utilities</h3>
+                <div class="mod-meta">
+                    <span>🎮 MC 1.20.1</span>
+                    <span>⭐ 4.5</span>
+                </div>
+                <p>Essential utilities and tweaks for your Forge modpack.</p>
+                <div class="mod-stats">
+                    <span>⬇️ 5,890 downloads</span>
+                    <span>📅 April 2026</span>
+                </div>
+                <a href="#" class="btn-card">Download</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-card-header">
+                    <div class="mod-tag neoforge">NeoForge</div>
+                    <div class="mod-version">v1.1.0</div>
+                </div>
+                <h3>🌍 World Generator</h3>
+                <div class="mod-meta">
+                    <span>🎮 MC 1.21.4</span>
+                    <span>⭐ 4.9</span>
+                </div>
+                <p>Generate stunning custom worlds with unique biomes and structures.</p>
+                <div class="mod-stats">
+                    <span>⬇️ 12,750 downloads</span>
+                    <span>📅 June 2026</span>
+                </div>
+                <a href="#" class="btn-card">Download</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-card-header">
+                    <div class="mod-tag fabric">Fabric</div>
+                    <div class="mod-version">v3.0.0</div>
+                </div>
+                <h3>🎒 Inventory Plus</h3>
+                <div class="mod-meta">
+                    <span>🎮 MC 1.21.4</span>
+                    <span>⭐ 4.7</span>
+                </div>
+                <p>Expand and organise your inventory with smart sorting features.</p>
+                <div class="mod-stats">
+                    <span>⬇️ 9,100 downloads</span>
+                    <span>📅 May 2026</span>
+                </div>
+                <a href="#" class="btn-card">Download</a>
+            </div>
+
+            <div class="mod-card">
+                <div class="mod-card-header">
+                    <div class="mod-tag forge">Forge</div>
+                    <div class="mod-version">v2.3.1</div>
+                </div>
+                <h3>⚔️ Weapons & Armour</h3>
+                <div class="mod-meta">
+                    <span>🎮 MC 1.20.1</span>
+                    <span>⭐ 4.8</span>
+                </div>
+                <p>Adds over 50 new weapons and armour sets to your game.</p>
+                <div class="mod-stats">
+                    <span>⬇️ 15,300 downloads</span>
+                    <span>📅 June 2026</span>
+                </div>
+                <a href="#" class="btn-card">Download</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Discord Section -->
+    <section class="discord-section" id="discord">
+        <div class="discord-box">
+            <h2>💬 Join Our Discord Community</h2>
+            <p>Get mod updates, report bugs, suggest features and chat with other players!</p>
+            <a href="YOUR_DISCORD_LINK_HERE" target="_blank" class="btn-discord">
+                Join Discord Server
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>⚒️ ModShowcase</h3>
+                <p>Your go-to place for Minecraft mods, custom items, mappings and more!</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#mods">Mods</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#discord">Discord</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Mod Types</h3>
+                <ul>
+                    <li><a href="#">NeoForge</a></li>
+                    <li><a href="#">Fabric</a></li>
+                    <li><a href="#">Forge</a></li>
+                    <li><a href="#">Custom Items</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="YOUR_DISCORD_LINK_HERE" target="_blank">Discord Server</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">CurseForge</a></li>
+                    <li><a href="#">Modrinth</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ModShowcase. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+<
+
