@@ -1101,4 +1101,21 @@ body.light .mod-version {
         padding: 8px 0;
         border-bottom: 1px solid #2a2a4a;
     }
+}/* YouTube Video Wrapper */
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 177%;
+    background-color: #0f0f1a;
+    overflow: hidden;
+    border-radius: 8px 8px 0 0;
+}
+
+.gallery-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
 }
